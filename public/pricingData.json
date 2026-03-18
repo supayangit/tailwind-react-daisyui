@@ -1,0 +1,110 @@
+[
+    {
+        "id": "starter",
+        "name": "Starter",
+        "price": 1200,
+        "duration": "month",
+        "popular": false,
+        "badge": null,
+        "description": "Ideal for beginners starting their fitness journey",
+        "features": [
+            "Gym access (standard hours)",
+            "All strength & cardio equipment",
+            "Basic locker",
+            "Changing room access",
+            "Drinking water",
+            "Introductory gym orientation (1 session)",
+            "Front desk assistance"
+        ],
+        "limitations": [
+            "No personal trainer",
+            "No group classes",
+            "No diet plan"
+        ]
+    },
+    {
+        "id": "standard",
+        "name": "Standard",
+        "price": 3000,
+        "duration": "month",
+        "popular": true,
+        "badge": "Most Popular",
+        "description": "Balanced plan for consistent gym-goers",
+        "features": [
+            "Full gym access",
+            "All equipment + cardio zone",
+            "Locker access",
+            "Changing room + shower",
+            "WiFi access",
+            "1–2 personal trainer sessions/month",
+            "Workout guidance",
+            "Access to selected group classes (yoga, HIIT)"
+        ],
+        "limitations": [
+            "Limited trainer sessions",
+            "Limited class access"
+        ]
+    },
+    {
+        "id": "premium",
+        "name": "Premium",
+        "price": 5000,
+        "duration": "month",
+        "popular": false,
+        "badge": null,
+        "description": "Advanced plan for serious fitness results",
+        "features": [
+            "Full gym access + priority hours",
+            "Dedicated strength & functional zones",
+            "Premium locker",
+            "Shower + towel service",
+            "Steam/sauna (if available)",
+            "Personalized diet plan",
+            "Weekly progress tracking",
+            "Body composition analysis",
+            "Trainer chat support"
+        ],
+        "limitations": []
+    },
+    {
+        "id": "elite",
+        "name": "Elite",
+        "price": 9000,
+        "duration": "month",
+        "popular": false,
+        "badge": "Best Value",
+        "description": "Complete transformation with dedicated coaching",
+        "features": [
+            "Unlimited gym access (anytime priority)",
+            "VIP training zones",
+            "Private locker",
+            "Shower + towel + premium amenities",
+            "Before/after reports",
+            "24/7 trainer support",
+            "Priority assistance"
+        ],
+        "limitations": []
+    },
+    {
+        "id": "daily_pass",
+        "name": "Daily Pass",
+        "price": 200,
+        "duration": "day",
+        "popular": false,
+        "badge": null,
+        "description": "Short-term access without commitment",
+        "features": [
+            "One-day full gym access",
+            "Basic locker",
+            "Changing room",
+            "Before/after reports",
+            "24/7 trainer support",
+            "Priority assistance"
+        ],
+        "limitations": [
+            "No trainer",
+            "No classes",
+            "No tracking"
+        ]
+    }
+]

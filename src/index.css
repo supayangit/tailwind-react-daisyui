@@ -1,0 +1,24 @@
+@import url('https://fonts.googleapis.com/css2?family=Datatype:wght@100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+#root {
+  width: 1200px;
+  max-width: 100%;
+  margin: 0 auto;
+  text-align: center;
+  border-inline: 1px solid var(--border);
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Datatype", monospace;
+  margin: 0 auto;
+  font-optical-sizing: auto;
+  font-style: auto;
+  font-weight: auto;
+  padding: 12px;
+  margin: 0 auto;
+}
+
