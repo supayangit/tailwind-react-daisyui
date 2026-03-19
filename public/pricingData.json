@@ -2,7 +2,7 @@
     {
         "id": "starter",
         "name": "Starter",
-        "price": 1200,
+        "price": "20/mo",
         "duration": "month",
         "popular": false,
         "badge": null,
@@ -25,7 +25,7 @@
     {
         "id": "standard",
         "name": "Standard",
-        "price": 3000,
+        "price": "45/mo",
         "duration": "month",
         "popular": true,
         "badge": "Most Popular",
@@ -48,7 +48,7 @@
     {
         "id": "premium",
         "name": "Premium",
-        "price": 5000,
+        "price": "60/mo",
         "duration": "month",
         "popular": false,
         "badge": null,
@@ -69,7 +69,7 @@
     {
         "id": "elite",
         "name": "Elite",
-        "price": 9000,
+        "price": "90/mo",
         "duration": "month",
         "popular": false,
         "badge": "Best Value",
@@ -88,7 +88,7 @@
     {
         "id": "daily_pass",
         "name": "Daily Pass",
-        "price": 200,
+        "price": "0.75/dy",
         "duration": "day",
         "popular": false,
         "badge": null,
