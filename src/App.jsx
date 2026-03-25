@@ -7,8 +7,8 @@ import ResultChart from './ResultChart/ResultChart'
 import axios from 'axios'
 import MarksChart from './MarksChart/MarksChart'
 
-const pricingPromise = fetch('pricingData.json').then(res => res.json());
-const marksPromise = axios.get('marksData.json');
+const pricingPromise = fetch('/pricingData.json').then(res => res.json());
+const marksPromise = axios.get('/marksData.json');
 
 
 function App() {
